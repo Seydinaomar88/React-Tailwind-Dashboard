@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Activer le mode sombre avec la classe 'dark' */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Styles de base sans @apply */
+body {
+  background-color: #f9fafb;
+}
+
+.dark body {
+  background-color: #111827;
+}
