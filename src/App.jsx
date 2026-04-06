@@ -6,6 +6,9 @@ import Accueil from './pages/Accueil';
 import Page1 from './pages/Page1';
 import Page2 from './pages/Page2';
 import Page3 from './pages/Page3';
+import PageDetail from "./pages/Page-detail"; 
+import Pays from './pages/Pays';
+import CountryDetail from './pages/CountryDetail';
 import Parametre from './pages/Parametre';
 
 function App() {
@@ -30,6 +33,9 @@ function App() {
             <Route path="/page1" element={<Page1 />} />
             <Route path="/page2" element={<Page2 />} />
             <Route path="/page3" element={<Page3 />} />
+            <Route path="/page-detail/:id" element={<PageDetail />} />
+            <Route path="/pays" element={<Pays />} />
+            <Route path="/pays/:code" element={<CountryDetail />} />
             <Route path="/parametres" element={<Parametre />} />
           </Routes>
         </main>

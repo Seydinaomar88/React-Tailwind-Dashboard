@@ -1,5 +1,6 @@
 import React from 'react';
 import { FaEdit, FaTrash, FaEye } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
 
 const getRoleColor = (role) => {
   const roles = {
@@ -56,13 +57,17 @@ const Tableau = ({ data, onEdit, onDelete, onView }) => {
                 </td>
                 <td className="px-6 py-4 whitespace-nowrap text-sm font-medium">
                   <div className="flex space-x-3">
-                    <button
-                      onClick={() => onView && onView(user)}
-                      className="text-blue-600 dark:text-blue-400 hover:text-blue-900 dark:hover:text-blue-300 transition-colors"
-                      title="Voir"
+                    <Link to={`/page-detail/${user.id}`}>
+                      <FaEye size={18} />
+                    </Link>
+                    {/* <Link
+                    to="/page-detail" state={user}
+                      // onClick={() => onView && onView(user)}
+                      // className="text-blue-600 dark:text-blue-400 hover:text-blue-900 dark:hover:text-blue-300 transition-colors"
+                      // title="Voir"
                     >
                       <FaEye size={18} />
-                    </button>
+                    </Link> */}
                     <button
                       onClick={() => onEdit && onEdit(user)}
                       className="text-green-600 dark:text-green-400 hover:text-green-900 dark:hover:text-green-300 transition-colors"
